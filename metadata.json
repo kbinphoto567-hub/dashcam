@@ -1,0 +1,6 @@
+{
+  "name": "Blackbox Dual — Offline Dashcam",
+  "description": "Fully offline dual-camera dashcam app recording front and rear cameras simultaneously into separate loop files, with Full HD dual photo capture, no-GPS accelerometer speedometer, G-force auto-lock, and exportable native Android CameraX APK project.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

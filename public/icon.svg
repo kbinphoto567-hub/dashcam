@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#07080A"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#222630" stroke-width="6"/>
+  <!-- Outer lens ring -->
+  <circle cx="256" cy="256" r="154" fill="#0F1115" stroke="#2E3442" stroke-width="8"/>
+  <!-- Split dual-camera aperture -->
+  <path d="M256 122A134 134 0 0 0 122 256A134 134 0 0 0 256 390V122Z" fill="#171B23"/>
+  <path d="M256 122A134 134 0 0 1 390 256A134 134 0 0 1 256 390V122Z" fill="#1D222D"/>
+  <line x1="256" y1="122" x2="256" y2="390" stroke="#07080A" stroke-width="10"/>
+  <!-- Dual inner glass optics -->
+  <circle cx="204" cy="256" r="34" fill="#0B0D11" stroke="#F59E0B" stroke-width="6"/>
+  <circle cx="308" cy="256" r="34" fill="#0B0D11" stroke="#EF4444" stroke-width="6"/>
+  <circle cx="204" cy="256" r="12" fill="#F59E0B"/>
+  <circle cx="308" cy="256" r="12" fill="#EF4444"/>
+  <!-- Corner viewfinder ticks -->
+  <path d="M96 144V104H136" stroke="#9AA1AE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M416 144V104H376" stroke="#9AA1AE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 368V408H136" stroke="#9AA1AE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M416 368V408H376" stroke="#9AA1AE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
